@@ -76,8 +76,8 @@ mod tests {
             version: 1,
             projects: vec![Project {
                 id: "p1".into(),
-                name: "incubody".into(),
-                cwd: "/Users/jyp-mac/develop/haetap/incubody".into(),
+                name: "my-project".into(),
+                cwd: "/Users/me/develop/my-project".into(),
             }],
             services: vec![Service {
                 id: "s1".into(),

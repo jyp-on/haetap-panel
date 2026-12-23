@@ -65,7 +65,7 @@ export function ProjectFormModal({ open, initial, onClose, onSubmit }: Props) {
             label="작업 디렉토리 (cwd)"
             value={cwd}
             onChange={(e) => setCwd(e.target.value)}
-            placeholder="/Users/jyp-mac/develop/haetap/incubody"
+            placeholder="/Users/me/develop/my-project"
             slotProps={{
               input: {
                 endAdornment: (

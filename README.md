@@ -87,7 +87,7 @@ type Service = { id, projectId, name, command }   // cwd는 부모 프로젝트�
 
 ## 사용 흐름
 
-1. 프로젝트 추가 — Finder로 cwd 선택 (예: `~/develop/haetap/incubody`)
+1. 프로젝트 추가 — Finder로 cwd 선택 (예: `~/develop/my-project`)
 2. 서비스 추가 — 이름 입력 + Autocomplete에서 `*.sh` 선택 (재귀 검색)
 3. 카드의 Start → 자동으로 탭 생성 + 활성화 → 터미널에 실시간 출력
 4. 터미널 클릭으로 포커스 → 키 입력은 자식 stdin으로 (예: `flutter run`의 `r`)
